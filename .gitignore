@@ -25,7 +25,7 @@ archive-2/*.csv
 !archive-2/data_summary.csv
 !archive-2/device_info.csv
 !archive-2/features.csv
-
+archive-2/archive/
 # Generated data artifacts.
 data/labeled_devices/
 data/lodo_top20/
