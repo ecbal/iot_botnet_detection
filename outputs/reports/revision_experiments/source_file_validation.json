@@ -1,0 +1,246 @@
+{
+  "protocol": "Whole source CSV files held out; top-20 selected from a random sample of training source files only",
+  "seed": 42,
+  "train_files": [
+    "1.gafgyt.combo.csv",
+    "1.gafgyt.junk.csv",
+    "1.gafgyt.scan.csv",
+    "1.gafgyt.udp.csv",
+    "1.mirai.syn.csv",
+    "1.mirai.udp.csv",
+    "2.benign.csv",
+    "2.gafgyt.combo.csv",
+    "2.gafgyt.junk.csv",
+    "2.gafgyt.scan.csv",
+    "2.gafgyt.tcp.csv",
+    "2.gafgyt.udp.csv",
+    "2.mirai.scan.csv",
+    "2.mirai.udp.csv",
+    "2.mirai.udpplain.csv",
+    "3.benign.csv",
+    "3.gafgyt.combo.csv",
+    "3.gafgyt.scan.csv",
+    "3.gafgyt.tcp.csv",
+    "3.gafgyt.udp.csv",
+    "4.benign.csv",
+    "4.gafgyt.junk.csv",
+    "4.gafgyt.scan.csv",
+    "4.gafgyt.tcp.csv",
+    "4.gafgyt.udp.csv",
+    "4.mirai.ack.csv",
+    "4.mirai.scan.csv",
+    "4.mirai.syn.csv",
+    "4.mirai.udp.csv",
+    "4.mirai.udpplain.csv",
+    "5.gafgyt.combo.csv",
+    "5.gafgyt.scan.csv",
+    "5.gafgyt.tcp.csv",
+    "5.gafgyt.udp.csv",
+    "5.mirai.ack.csv",
+    "5.mirai.scan.csv",
+    "5.mirai.syn.csv",
+    "5.mirai.udp.csv",
+    "6.benign.csv",
+    "6.gafgyt.combo.csv",
+    "6.gafgyt.junk.csv",
+    "6.gafgyt.scan.csv",
+    "6.gafgyt.tcp.csv",
+    "6.mirai.ack.csv",
+    "6.mirai.syn.csv",
+    "6.mirai.udp.csv",
+    "6.mirai.udpplain.csv",
+    "7.benign.csv",
+    "7.gafgyt.combo.csv",
+    "7.gafgyt.junk.csv",
+    "7.gafgyt.scan.csv",
+    "7.gafgyt.udp.csv",
+    "8.benign.csv",
+    "8.gafgyt.combo.csv",
+    "8.gafgyt.scan.csv",
+    "8.gafgyt.tcp.csv",
+    "8.gafgyt.udp.csv",
+    "8.mirai.ack.csv",
+    "8.mirai.scan.csv",
+    "8.mirai.syn.csv",
+    "8.mirai.udp.csv",
+    "9.benign.csv",
+    "9.gafgyt.combo.csv",
+    "9.gafgyt.junk.csv",
+    "9.gafgyt.scan.csv",
+    "9.gafgyt.tcp.csv",
+    "9.mirai.ack.csv",
+    "9.mirai.scan.csv",
+    "9.mirai.syn.csv",
+    "9.mirai.udp.csv",
+    "9.mirai.udpplain.csv"
+  ],
+  "test_files": [
+    "1.benign.csv",
+    "1.gafgyt.tcp.csv",
+    "1.mirai.ack.csv",
+    "1.mirai.scan.csv",
+    "1.mirai.udpplain.csv",
+    "2.mirai.ack.csv",
+    "2.mirai.syn.csv",
+    "3.gafgyt.junk.csv",
+    "4.gafgyt.combo.csv",
+    "5.benign.csv",
+    "5.gafgyt.junk.csv",
+    "5.mirai.udpplain.csv",
+    "6.gafgyt.udp.csv",
+    "6.mirai.scan.csv",
+    "7.gafgyt.tcp.csv",
+    "8.gafgyt.junk.csv",
+    "8.mirai.udpplain.csv",
+    "9.gafgyt.udp.csv"
+  ],
+  "train_rows": 5651941,
+  "test_rows": 1410665,
+  "train_benign": 444230,
+  "train_attack": 5207711,
+  "test_benign": 111702,
+  "test_attack": 1298963,
+  "ranking_sample": {
+    "sample_rows": 352800,
+    "sample_benign": 34830,
+    "sample_attack": 317970,
+    "sample_and_fit_seconds": 32.96909812500235,
+    "fit_seconds": 7.616320458007976
+  },
+  "top20_ranked": [
+    {
+      "rank": 1,
+      "feature": "HH_jit_L0.01_mean",
+      "importance": 0.13793723188677473
+    },
+    {
+      "rank": 2,
+      "feature": "HpHp_L0.1_std",
+      "importance": 0.05428569159070472
+    },
+    {
+      "rank": 3,
+      "feature": "HpHp_L0.01_radius",
+      "importance": 0.052400804100613964
+    },
+    {
+      "rank": 4,
+      "feature": "HH_L0.01_radius",
+      "importance": 0.05235105301487526
+    },
+    {
+      "rank": 5,
+      "feature": "HpHp_L0.01_weight",
+      "importance": 0.04927368534297029
+    },
+    {
+      "rank": 6,
+      "feature": "MI_dir_L0.01_weight",
+      "importance": 0.043183360929130644
+    },
+    {
+      "rank": 7,
+      "feature": "MI_dir_L0.1_weight",
+      "importance": 0.037780411386120726
+    },
+    {
+      "rank": 8,
+      "feature": "HpHp_L0.1_radius",
+      "importance": 0.035549400664597865
+    },
+    {
+      "rank": 9,
+      "feature": "HH_jit_L0.1_mean",
+      "importance": 0.033602698081131484
+    },
+    {
+      "rank": 10,
+      "feature": "HpHp_L1_radius",
+      "importance": 0.030876543430042157
+    },
+    {
+      "rank": 11,
+      "feature": "HpHp_L0.01_std",
+      "importance": 0.03075081222059263
+    },
+    {
+      "rank": 12,
+      "feature": "H_L0.1_weight",
+      "importance": 0.025449750034678552
+    },
+    {
+      "rank": 13,
+      "feature": "HH_L0.01_covariance",
+      "importance": 0.024752881311596087
+    },
+    {
+      "rank": 14,
+      "feature": "H_L0.01_weight",
+      "importance": 0.024651981700306594
+    },
+    {
+      "rank": 15,
+      "feature": "HH_L0.1_radius",
+      "importance": 0.0209616538579858
+    },
+    {
+      "rank": 16,
+      "feature": "HH_L0.1_pcc",
+      "importance": 0.018321075867921068
+    },
+    {
+      "rank": 17,
+      "feature": "HH_jit_L0.1_variance",
+      "importance": 0.018127089598422668
+    },
+    {
+      "rank": 18,
+      "feature": "HH_L0.01_weight",
+      "importance": 0.018014949041364657
+    },
+    {
+      "rank": 19,
+      "feature": "HH_jit_L5_mean",
+      "importance": 0.015928635850835697
+    },
+    {
+      "rank": 20,
+      "feature": "H_L0.01_mean",
+      "importance": 0.015482004182484152
+    }
+  ],
+  "input_columns": [
+    "MI_dir_L0.1_weight",
+    "MI_dir_L0.01_weight",
+    "H_L0.1_weight",
+    "H_L0.01_weight",
+    "H_L0.01_mean",
+    "HH_L0.1_radius",
+    "HH_L0.1_pcc",
+    "HH_L0.01_weight",
+    "HH_L0.01_radius",
+    "HH_L0.01_covariance",
+    "HH_jit_L5_mean",
+    "HH_jit_L0.1_mean",
+    "HH_jit_L0.1_variance",
+    "HH_jit_L0.01_mean",
+    "HpHp_L1_radius",
+    "HpHp_L0.1_std",
+    "HpHp_L0.1_radius",
+    "HpHp_L0.01_weight",
+    "HpHp_L0.01_std",
+    "HpHp_L0.01_radius"
+  ],
+  "tn": 111702,
+  "fp": 0,
+  "fn": 55,
+  "tp": 1298908,
+  "accuracy": 0.9999610112960908,
+  "attack_precision": 1.0,
+  "attack_recall": 0.9999576585322292,
+  "benign_recall": 1.0,
+  "f1": 0.9999788288179051,
+  "loading_seconds": 21.762404998997226,
+  "training_seconds": 73.34472904200084,
+  "prediction_seconds": 0.2925765000109095
+}

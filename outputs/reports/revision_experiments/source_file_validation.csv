@@ -1,0 +1,2 @@
+protocol,seed,train_rows,test_rows,train_benign,train_attack,test_benign,test_attack,tn,fp,fn,tp,accuracy,attack_precision,attack_recall,benign_recall,f1,loading_seconds,training_seconds,prediction_seconds
+Whole source CSV files held out; top-20 selected from a random sample of training source files only,42,5651941,1410665,444230,5207711,111702,1298963,111702,0,55,1298908,0.9999610112960908,1.0,0.9999576585322292,1.0,0.9999788288179051,21.762404998997226,73.34472904200084,0.2925765000109095
